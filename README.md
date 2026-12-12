@@ -1,94 +1,70 @@
-# 👋 Olá! Eu sou o Mateus Mourão
+<h1 align="center">Mateus Mourão</h1>
+<p align="center"><b>Desenvolvedor Full Stack · C#/.NET, NestJS e IA aplicada</b><br/>Crateús, CE · Brasil</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mathieux-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-mourao/)
-[![Instagram](https://img.shields.io/badge/@eimathieu-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/eimathieu/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateusvmourao@gmail.com)
-
----
-
-## 🎯 Sobre mim
-
-Desenvolvedor Full Stack com **4+ anos de experiência** especializado em **C#, .NET e arquitetura de microsserviços**. Atualmente trabalhando com soluções backend para o setor imobiliário, utilizando .NET 6+, Minimal APIs, PostgreSQL, MongoDB e ElasticSearch.
-
-Tenho experiência sólida em **sistemas financeiros** (Open Banking, PIX) e **seguros**, sempre aplicando **Clean Code**, **Design Patterns** e práticas de **CI/CD**. Minha trajetória inclui desde a construção de MVPs até a evolução de sistemas legados de alta complexidade.
-
-📍 **Crateús, Ceará** | 🎓 **Tecnólogo em Análise e Desenvolvimento de Sistemas - FAM (2025)**
+<p align="center">
+  <a href="https://mathieux-dev.github.io/MathieuxPortfolio/"><img src="https://img.shields.io/badge/Portfólio-22c55e?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"/></a>
+  <a href="https://www.linkedin.com/in/mateus-mourao/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mateusvmourao@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.instagram.com/eimathieu/"><img src="https://img.shields.io/badge/@eimathieu-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
 
 ---
 
-## 💼 Experiência Atual
+Desenvolvo backend há mais de 5 anos, com foco em **APIs, microsserviços e integrações** em C#/.NET e NestJS. Hoje trabalho em duas frentes: modernização de sistemas legados e sustentação de e-commerce em produção, e produtos com **IA aplicada** (agentes com LLM e RAG, OCR para validação de documentos).
 
-**Desenvolvedor Backend** *(Nov 2024 - Presente)*
+Passei por **Open Banking e PIX** (FitBank), **seguros** (super app da Icatu, 50 mil+ downloads) e **CRM imobiliário** (Eemovel). Trabalho com Clean Architecture, DDD, SOLID e TDD, em Azure e AWS.
 
-- Desenvolvimento e evolução de soluções para o setor imobiliário (CRM e plataformas web)
-- Implementação de módulos de vendas com integração a ferramentas externas
-- Arquitetura de APIs com .NET 6+, Minimal APIs e padrões RESTful
-- Trabalho com alto volume de dados usando PostgreSQL, MongoDB e ElasticSearch
-- Integração com AWS (SNS, SQS) e deploys via Azure DevOps
-- Liderança técnica em microprojetos focados em performance e escalabilidade
+### Onde estou
 
----
+- **Stefanini · Ferreira Costa** (out/2025 – hoje): migração do sistema de romaneio de Delphi para NestJS + Oracle e sustentação do e-commerce (pagamentos, pedidos travados, gateways).
+- **Eemovel** (nov/2024 – dez/2026): backend do eOS, sistema para imobiliárias operado por agentes de IA, com LLM, RAG, OCR e integração com WhatsApp.
 
-## 🚀 Projetos Destacados
+### Projetos em destaque
 
-### 🏦 Plataforma de Open Banking - FitBank
-Sistema completo de Open Banking desenvolvido em parceria com a UFC, facilitando acesso a serviços bancários digitais. Atuei no backend com C#, .NET Framework e PostgreSQL, participando de todo o ciclo de desenvolvimento em metodologia ágil.
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**FluxPay**](https://github.com/mathieux-dev/FluxPay) | Gateway de pagamentos white-label: HMAC, JWT RS256, AES-256-GCM, rate limiting e audit logs assinados | .NET 9 · PostgreSQL · Redis · xUnit |
+| [**Good Hamburger**](https://github.com/mathieux-dev/good-hamburger) | Sistema de pedidos com regras de combo, frontend Blazor e gate de 90% de cobertura no CI | .NET 8 · Blazor · Testcontainers · GitHub Actions |
+| [**TalentVault**](https://github.com/mathieux-dev/TalentVault) | SaaS multi-tenant de banco de currículos | .NET 8 · Clean Architecture · Next.js · PostgreSQL |
+| [**Portfólio**](https://github.com/mathieux-dev/MathieuxPortfolio) | Site pessoal com deploy automático no GitHub Pages | React · TypeScript · Tailwind · Vite |
 
-### 💸 Sistema de Pagamentos PIX - FitBank
-Participação no desenvolvimento e entrega do sistema de pagamentos instantâneos via PIX, trabalhando com APIs REST, microsserviços e integração com bancos SQL Server e PostgreSQL.
+### Stack
 
-### 📱 Super App de Seguros
-Desenvolvimento do MVP da conta digital e participação no super app de uma grande seguradora. Atuei em squad multidisciplinar usando C#, Node.js, Flutter, Angular e PostgreSQL, com foco em APIs de produtos de seguro e investimento.
-
-### 🏢 CRM Imobiliário
-Entrega do novo site do CRM e reestruturação de funcionalidades críticas. Implementação de melhorias em performance, segurança e escalabilidade usando .NET 6+, Minimal APIs e stack moderna de dados.
-
----
-
-## 🛠 Stack Tecnológica
-
-### Backend
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET_6+-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+**Backend** &nbsp;
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+**IA** &nbsp;
+![LLM](https://img.shields.io/badge/LLM-111827?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square)
+![Agentes](https://img.shields.io/badge/Agentes_de_IA-111827?style=flat-square)
+![OCR](https://img.shields.io/badge/OCR-111827?style=flat-square)
+
+**Frontend e mobile** &nbsp;
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### Banco de Dados
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+**Dados** &nbsp;
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![ElasticSearch](https://img.shields.io/badge/ElasticSearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-### Cloud & DevOps
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azure-devops&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Cloud e DevOps** &nbsp;
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Mensageria & Ferramentas
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
-![Hangfire](https://img.shields.io/badge/Hangfire-00A98F?style=flat-square&logoColor=white)
-
-**Práticas:** Clean Code · Design Patterns · TDD · CI/CD · Microsserviços · RESTful APIs · SCRUM · Kanban
+**Práticas:** Clean Architecture · DDD · SOLID · TDD · Microsserviços · APIs REST · SCRUM · Kanban
 
 ---
 
-## 📬 Vamos conversar?
-
-- 📧 **Email:** mateusvmourao@gmail.com
-- � **WhoatsApp:** (88) 9 9345-1030
-- 💼 **LinkedIn:** [linkedin.com/in/mateus-mourao](https://www.linkedin.com/in/mateus-mourao/)
-- �  **GitHub:** [github.com/mathieux-dev](https://github.com/mathieux-dev)
-
----
-
-> *"Código limpo não é escrito seguindo regras. Você não se torna um artesão de software ao aprender uma lista do que fazer e não fazer. Profissionalismo e artesanato vêm de valores que direcionam disciplinas."* - Robert C. Martin
+<p align="center">Tecnólogo em Análise e Desenvolvimento de Sistemas (FAM) · Inglês fluente · Espanhol intermediário</p>
